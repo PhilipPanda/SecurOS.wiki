@@ -6,9 +6,6 @@ Welcome to the official wiki page for SecurOS, a penetration testing Ubuntu-base
 ## Installation
 Installation guide can be found [here](https://github.com/PhilipPanda/SecurOS/blob/main/docs/HOWTO-INSTALL.md)
 
-## Lisence
-Lisence can be found [here](https://github.com/PhilipPanda/SecurOS/blob/main/Lisence.md)
-
 ## Usage
 SecurOS is designed for educational purposes and security testing. It is intended for both learners looking to understand security concepts and experts seeking to identify vulnerabilities in their online creations.
 
