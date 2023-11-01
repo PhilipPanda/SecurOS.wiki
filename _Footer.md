@@ -1,1 +1,0 @@
-![footer](https://raw.githubusercontent.com/PhilipPanda/SecurOS/main/img/footer.png)
