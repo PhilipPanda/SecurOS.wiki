@@ -1,7 +1,7 @@
 ![Logo](https://raw.githubusercontent.com/PhilipPanda/SecurOS/main/img/logo-2.png)
-# SecurOS Secure Ubuntu Linux Operating System
+# SecurOS Secure Arch Linux Operating System
 ## Introduction
-Welcome to the official wiki page for SecurOS, a penetration testing Ubuntu-based distribution. This wiki serves as a comprehensive resource to help you get started with SecurOS and provides essential information on its features, installation, usage, and community support.
+Welcome to the official wiki page for SecurOS, a penetration testing Arch-based distribution. This wiki serves as a comprehensive resource to help you get started with SecurOS and provides essential information on its features, installation, usage, and community support.
 
 ## Installation
 Installation guide can be found [here](https://github.com/PhilipPanda/SecurOS/blob/main/docs/HOWTO-INSTALL.md)
