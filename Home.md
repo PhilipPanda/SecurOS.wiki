@@ -1,4 +1,4 @@
-![Logo](https://raw.githubusercontent.com/PhilipPanda/SecurOS/main/img/logo-2.png)
+![Logo](https://raw.githubusercontent.com/PhilipPanda/SecurOS/main/img/logo.png)
 # SecurOS Secure Arch Linux Operating System
 ## Introduction
 Welcome to the official wiki page for SecurOS, a penetration testing Arch-based distribution. This wiki serves as a comprehensive resource to help you get started with SecurOS and provides essential information on its features, installation, usage, and community support.
@@ -13,4 +13,4 @@ SecurOS is designed for educational purposes and security testing. It is intende
 FAQ can be found [here](https://github.com/PhilipPanda/SecurOS/blob/main/docs/FAQ.md)
 
 ## External Links
-SecurOS 2023 [templeenterprise](https://templeenterprise.com)
+SecurOS 2023-2024 [templeenterprise](https://templeenterprise.com)
