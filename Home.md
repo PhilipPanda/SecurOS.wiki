@@ -13,4 +13,4 @@ SecurOS is designed for educational purposes and security testing. It is intende
 FAQ can be found [here](https://github.com/PhilipPanda/SecurOS/blob/main/docs/FAQ.md)
 
 ## External Links
-SecurOS 2023-2024 [templeenterprise](https://templeenterprise.com)
+SecurOS 2023-2026 [templeenterprise](https://templeenterprise.com)
